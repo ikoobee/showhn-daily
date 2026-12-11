@@ -9,7 +9,18 @@
 ## Today
 
 <!-- digest:start -->
-_The first run will fill this section with today's Top 10._
+**2026-12-11**
+
+1. **[Show HN: Cekura – Benchmarking emotional intelligence in voice AI](https://news.ycombinator.com/item?id=50840628)** — 77 points · 41 comments · by atarus · [讨论](https://news.ycombinator.com/item?id=50840628)
+2. **[Show HN: Underlay, Arch Linux full screen on a Mac without dual booting](https://seg6.space/underlay/)** — 71 points · 37 comments · by seg6 · [讨论](https://news.ycombinator.com/item?id=50848651)
+3. **[Show HN: Muscle.fyi – a 3D atlas of muscles and the exercises that work them](https://muscle.fyi/)** — 47 points · 13 comments · by kontsedal · [讨论](https://news.ycombinator.com/item?id=50837739)
+4. **[Show HN: pistograph - Design and 3D print a pyramid relief](https://pistograph.com)** — 13 points · 10 comments · by TraustiThor · [讨论](https://news.ycombinator.com/item?id=50843268)
+5. **[Show HN: Merrai – A General Interface for AI with Interoperable Context](https://merrai.co/)** — 10 points · 10 comments · by majmal · [讨论](https://news.ycombinator.com/item?id=50842487)
+6. **[Show HN: I built a desktop app for creating and exporting color systems](https://colorschemer.com/app)** — 9 points · 3 comments · by maxsavin · [讨论](https://news.ycombinator.com/item?id=50846278)
+7. **[Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)** — 8 points · 4 comments · by simedw · [讨论](https://news.ycombinator.com/item?id=50838363)
+8. **[Show HN: Fennec – Open-source, self-hostable home for any coding agent](https://runfennec.com/)** — 7 points · 3 comments · by Edward40 · [讨论](https://news.ycombinator.com/item?id=50840570)
+9. **[Show HN: Krewbot – Open-source Muse alternative that runs on your Mac](https://github.com/krewbot-organization/LocalMuse)** — 6 points · 4 comments · by personalaimustb · [讨论](https://news.ycombinator.com/item?id=50847033)
+10. **[Show HN: Fenshot, a chess PDF reader where every diagram becomes a board](https://fenshot.com/read/)** — 6 points · 1 comments · by scoriiu · [讨论](https://news.ycombinator.com/item?id=50837604)
 <!-- digest:end -->
 
 > Rules: Show HN posts from the last 24 hours above a points threshold, Top 10 by score, fewer if fewer qualify.
