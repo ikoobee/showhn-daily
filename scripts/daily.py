@@ -76,7 +76,7 @@ def item_line(i, hit):
     link = hit.get("url") or f"https://news.ycombinator.com/item?id={hit['objectID']}"
     hn = f"https://news.ycombinator.com/item?id={hit['objectID']}"
     return (f"{i}. **[{title}]({link})** — {points} points · {comments} comments · "
-            f"by {author} · [讨论]({hn})")
+            f"by {author} · [discuss]({hn})")
 
 
 def render_items(hits):
