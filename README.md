@@ -9,18 +9,18 @@
 ## Today
 
 <!-- digest:start -->
-**2026-12-11**
+**2026-12-13**
 
-1. **[Show HN: Cekura – Benchmarking emotional intelligence in voice AI](https://news.ycombinator.com/item?id=50840628)** — 77 points · 41 comments · by atarus · [discuss](https://news.ycombinator.com/item?id=50840628)
-2. **[Show HN: Underlay, Arch Linux full screen on a Mac without dual booting](https://seg6.space/underlay/)** — 71 points · 37 comments · by seg6 · [discuss](https://news.ycombinator.com/item?id=50848651)
-3. **[Show HN: Muscle.fyi – a 3D atlas of muscles and the exercises that work them](https://muscle.fyi/)** — 47 points · 13 comments · by kontsedal · [discuss](https://news.ycombinator.com/item?id=50837739)
-4. **[Show HN: pistograph - Design and 3D print a pyramid relief](https://pistograph.com)** — 13 points · 10 comments · by TraustiThor · [discuss](https://news.ycombinator.com/item?id=50843268)
-5. **[Show HN: Merrai – A General Interface for AI with Interoperable Context](https://merrai.co/)** — 10 points · 10 comments · by majmal · [discuss](https://news.ycombinator.com/item?id=50842487)
-6. **[Show HN: I built a desktop app for creating and exporting color systems](https://colorschemer.com/app)** — 9 points · 3 comments · by maxsavin · [discuss](https://news.ycombinator.com/item?id=50846278)
-7. **[Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)** — 8 points · 4 comments · by simedw · [discuss](https://news.ycombinator.com/item?id=50838363)
-8. **[Show HN: Fennec – Open-source, self-hostable home for any coding agent](https://runfennec.com/)** — 7 points · 3 comments · by Edward40 · [discuss](https://news.ycombinator.com/item?id=50840570)
-9. **[Show HN: Krewbot – Open-source Muse alternative that runs on your Mac](https://github.com/krewbot-organization/LocalMuse)** — 6 points · 4 comments · by personalaimustb · [discuss](https://news.ycombinator.com/item?id=50847033)
-10. **[Show HN: Fenshot, a chess PDF reader where every diagram becomes a board](https://fenshot.com/read/)** — 6 points · 1 comments · by scoriiu · [discuss](https://news.ycombinator.com/item?id=50837604)
+1. **[Show HN: Building a Peer to Peer "Internet"](https://github.com/plainprince/pwb)** — 113 points · 65 comments · by plainprince · [discuss](https://news.ycombinator.com/item?id=50864434)
+2. **[Show HN: AI Era: an open timeline of artificial intelligence since 1700](https://eraofai.org/)** — 88 points · 32 comments · by baursha · [discuss](https://news.ycombinator.com/item?id=50861666)
+3. **[Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch](https://github.com/Azzurriii/egron)** — 28 points · 10 comments · by azzurriii · [discuss](https://news.ycombinator.com/item?id=50865651)
+4. **[Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)](https://rdui.app)** — 21 points · 3 comments · by danwills · [discuss](https://news.ycombinator.com/item?id=50862399)
+5. **[Show HN: Turning an old iPad into an always-on wall dashboard](https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html)** — 19 points · 9 comments · by hzqtc · [discuss](https://news.ycombinator.com/item?id=50863119)
+6. **[Show HN: Local agent memory that learns from agent trajectories, in Rust](https://github.com/A79-ai/ampup-memory)** — 12 points · 7 comments · by irodov_rg · [discuss](https://news.ycombinator.com/item?id=50856791)
+7. **[Show HN: No Slop UI](https://no-slop-ui.dev/)** — 10 points · 8 comments · by LeoStehlik · [discuss](https://news.ycombinator.com/item?id=50865101)
+8. **[Show HN: GPT-6.3 Astra and Gemini made GEB videos and playgrounds](https://www.signalandnoise.email/projects/geb-astra/)** — 10 points · 8 comments · by synthiacipher · [discuss](https://news.ycombinator.com/item?id=50862998)
+9. **[Show HN: Box2D v3 fluids via liquidfun in WASM SIMD and workers](https://birchlabs.co.uk/mizuha-cosmos/)** — 8 points · 3 comments · by Birch-san · [discuss](https://news.ycombinator.com/item?id=50859513)
+10. **[Show HN: Brevier –  a reading browser on Rust (no webview, no CSS, no JS)](https://brevier.bizibah.com/)** — 5 points · 2 comments · by gurov · [discuss](https://news.ycombinator.com/item?id=50864792)
 <!-- digest:end -->
 
 > Rules: Show HN posts from the last 24 hours above a points threshold, Top 10 by score, fewer if fewer qualify.
