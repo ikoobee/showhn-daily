@@ -9,18 +9,18 @@
 ## Today
 
 <!-- digest:start -->
-**2026-12-13**
+**2026-12-15**
 
-1. **[Show HN: Building a Peer to Peer "Internet"](https://github.com/plainprince/pwb)** — 113 points · 65 comments · by plainprince · [discuss](https://news.ycombinator.com/item?id=50864434)
-2. **[Show HN: AI Era: an open timeline of artificial intelligence since 1700](https://eraofai.org/)** — 88 points · 32 comments · by baursha · [discuss](https://news.ycombinator.com/item?id=50861666)
-3. **[Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch](https://github.com/Azzurriii/egron)** — 28 points · 10 comments · by azzurriii · [discuss](https://news.ycombinator.com/item?id=50865651)
-4. **[Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)](https://rdui.app)** — 21 points · 3 comments · by danwills · [discuss](https://news.ycombinator.com/item?id=50862399)
-5. **[Show HN: Turning an old iPad into an always-on wall dashboard](https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html)** — 19 points · 9 comments · by hzqtc · [discuss](https://news.ycombinator.com/item?id=50863119)
-6. **[Show HN: Local agent memory that learns from agent trajectories, in Rust](https://github.com/A79-ai/ampup-memory)** — 12 points · 7 comments · by irodov_rg · [discuss](https://news.ycombinator.com/item?id=50856791)
-7. **[Show HN: No Slop UI](https://no-slop-ui.dev/)** — 10 points · 8 comments · by LeoStehlik · [discuss](https://news.ycombinator.com/item?id=50865101)
-8. **[Show HN: GPT-6.3 Astra and Gemini made GEB videos and playgrounds](https://www.signalandnoise.email/projects/geb-astra/)** — 10 points · 8 comments · by synthiacipher · [discuss](https://news.ycombinator.com/item?id=50862998)
-9. **[Show HN: Box2D v3 fluids via liquidfun in WASM SIMD and workers](https://birchlabs.co.uk/mizuha-cosmos/)** — 8 points · 3 comments · by Birch-san · [discuss](https://news.ycombinator.com/item?id=50859513)
-10. **[Show HN: Brevier –  a reading browser on Rust (no webview, no CSS, no JS)](https://brevier.bizibah.com/)** — 5 points · 2 comments · by gurov · [discuss](https://news.ycombinator.com/item?id=50864792)
+1. **[Show HN: Clackety – Mechanical keyboard sounds for the web](https://clackety.hunvreus.workers.dev/)** — 42 points · 16 comments · by hunvreus · [discuss](https://news.ycombinator.com/item?id=50888820)
+2. **[Show HN: Just Dashboard – a self-hosted control panel for a single Linux server](https://github.com/JustDashboard/Just-Dashboard)** — 32 points · 11 comments · by Wayy10 · [discuss](https://news.ycombinator.com/item?id=50885345)
+3. **[Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg](https://github.com/gnawbit/tabretake)** — 21 points · 1 comments · by gnawbit · [discuss](https://news.ycombinator.com/item?id=50890206)
+4. **[Show HN: A robot that physically operate an iPhone](https://github.com/physiclaw/PhysiClaw)** — 19 points · 10 comments · by qiaoqian · [discuss](https://news.ycombinator.com/item?id=50884028)
+5. **[Show HN: An open-source linter for SKILL.md where every rule quotes the docs](https://github.com/skillland-io/skill-validator)** — 18 points · 2 comments · by elv1s42 · [discuss](https://news.ycombinator.com/item?id=50889337)
+6. **[Show HN: Pomar – Small, fast compiling, system programming language](https://bbodi.github.io/pomarlang/)** — 16 points · 23 comments · by bbodi · [discuss](https://news.ycombinator.com/item?id=50891170)
+7. **[Show HN: P3dK – a 3D-printing workbench that runs in the browser](https://p3dk.com/)** — 11 points · 1 comments · by jonhinman · [discuss](https://news.ycombinator.com/item?id=50890802)
+8. **[Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch](https://www.mjanssen.nl/devbeacon/)** — 10 points · 0 comments · by marc0janssen · [discuss](https://news.ycombinator.com/item?id=50891117)
+9. **[Show HN: I built a multiplayer RTS game using GPT-Astra 6.3](https://www.rtsonline.io/)** — 8 points · 7 comments · by nickandbro · [discuss](https://news.ycombinator.com/item?id=50890645)
+10. **[Show HN: Metro – octilinear transit map layout](https://dawnofthe.dad/metro)** — 7 points · 1 comments · by userundefined · [discuss](https://news.ycombinator.com/item?id=50884001)
 <!-- digest:end -->
 
 > Rules: Show HN posts from the last 24 hours above a points threshold, Top 10 by score, fewer if fewer qualify.
