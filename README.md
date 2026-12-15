@@ -9,18 +9,18 @@
 ## Today
 
 <!-- digest:start -->
-**2026-12-15**
+**2026-12-16**
 
-1. **[Show HN: Clackety – Mechanical keyboard sounds for the web](https://clackety.hunvreus.workers.dev/)** — 42 points · 16 comments · by hunvreus · [discuss](https://news.ycombinator.com/item?id=50888820)
-2. **[Show HN: Just Dashboard – a self-hosted control panel for a single Linux server](https://github.com/JustDashboard/Just-Dashboard)** — 32 points · 11 comments · by Wayy10 · [discuss](https://news.ycombinator.com/item?id=50885345)
-3. **[Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg](https://github.com/gnawbit/tabretake)** — 21 points · 1 comments · by gnawbit · [discuss](https://news.ycombinator.com/item?id=50890206)
-4. **[Show HN: A robot that physically operate an iPhone](https://github.com/physiclaw/PhysiClaw)** — 19 points · 10 comments · by qiaoqian · [discuss](https://news.ycombinator.com/item?id=50884028)
-5. **[Show HN: An open-source linter for SKILL.md where every rule quotes the docs](https://github.com/skillland-io/skill-validator)** — 18 points · 2 comments · by elv1s42 · [discuss](https://news.ycombinator.com/item?id=50889337)
-6. **[Show HN: Pomar – Small, fast compiling, system programming language](https://bbodi.github.io/pomarlang/)** — 16 points · 23 comments · by bbodi · [discuss](https://news.ycombinator.com/item?id=50891170)
-7. **[Show HN: P3dK – a 3D-printing workbench that runs in the browser](https://p3dk.com/)** — 11 points · 1 comments · by jonhinman · [discuss](https://news.ycombinator.com/item?id=50890802)
-8. **[Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch](https://www.mjanssen.nl/devbeacon/)** — 10 points · 0 comments · by marc0janssen · [discuss](https://news.ycombinator.com/item?id=50891117)
-9. **[Show HN: I built a multiplayer RTS game using GPT-Astra 6.3](https://www.rtsonline.io/)** — 8 points · 7 comments · by nickandbro · [discuss](https://news.ycombinator.com/item?id=50890645)
-10. **[Show HN: Metro – octilinear transit map layout](https://dawnofthe.dad/metro)** — 7 points · 1 comments · by userundefined · [discuss](https://news.ycombinator.com/item?id=50884001)
+1. **[Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)](https://github.com/cleett/amda)** — 39 points · 5 comments · by cleett · [discuss](https://news.ycombinator.com/item?id=50906026)
+2. **[Show HN: Dedalus Machines – Putting the E back in EC2](https://news.ycombinator.com/item?id=50905886)** — 30 points · 9 comments · by windsor · [discuss](https://news.ycombinator.com/item?id=50905886)
+3. **[Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive](https://github.com/lymvista/DeskDive)** — 15 points · 1 comments · by lymvistan · [discuss](https://news.ycombinator.com/item?id=50905062)
+4. **[Show HN: Inflation Town – how money,supply and policy drive inflation](https://noisehuntlab.com/lab/inflation-town/)** — 10 points · 0 comments · by pankajti · [discuss](https://news.ycombinator.com/item?id=50898976)
+5. **[Show HN: Pzip – efficient, searchable compression for network packets](https://github.com/DelftThreatIntelligenceLab/pzip)** — 7 points · 1 comments · by djood · [discuss](https://news.ycombinator.com/item?id=50903193)
+6. **[Show HN: Gremlins – Go mutation testing that a coding agent can run end to end](https://gremlins.dev/0.9/usage/agents/)** — 7 points · 0 comments · by k3rn31 · [discuss](https://news.ycombinator.com/item?id=50900859)
+7. **[Show HN: CV Maker – a local-first job search app that works with Claude (MCP)](https://github.com/Tibab222/cvMaker)** — 6 points · 0 comments · by Tibab · [discuss](https://news.ycombinator.com/item?id=50905802)
+8. **[Show HN: CADground – open-source 3D agent harness for real world scans](https://github.com/flatlogic/cadground)** — 6 points · 0 comments · by PhilipDaineko · [discuss](https://news.ycombinator.com/item?id=50903628)
+9. **[Show HN: Renference – fast inferrence of Qwen4-35B on R9700](https://radicle.dpc.pw/nodes/radicle.dpc.pw/rad:z2L45WkPes8KgaUZxLP1x27buvydm)** — 6 points · 0 comments · by dpc_01234 · [discuss](https://news.ycombinator.com/item?id=50897834)
+10. **[Show HN: Ocelot – Compiled programming language for modelling programs with FSP](https://github.com/ocelotlang/ocelot)** — 5 points · 0 comments · by tiggerlicious · [discuss](https://news.ycombinator.com/item?id=50910147)
 <!-- digest:end -->
 
 > Rules: Show HN posts from the last 24 hours above a points threshold, Top 10 by score, fewer if fewer qualify.
