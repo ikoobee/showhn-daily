@@ -4,7 +4,7 @@
 
 ![daily workflow](https://github.com/ikoobee/showhn-daily/actions/workflows/daily.yml/badge.svg) ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 
-**中文**：Show HN 每日精选，独立开发者视角的 HN 日报——每天上午（北京时间）自动更新，无需安装、无需订阅邮箱。
+[中文文档](README.zh-CN.md) · English
 
 ## Today
 

@@ -34,6 +34,7 @@ if sys.stdout.encoding and sys.stdout.encoding.lower() not in ("utf-8", "utf8"):
 BEIJING = timezone(timedelta(hours=8))
 ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
+README_ZH = ROOT / "README.zh-CN.md"
 DAILY_DIR = ROOT / "daily"
 API = "https://hn.algolia.com/api/v1/search"
 WINDOW_HOURS = 24      # 拉取窗口：过去 N 小时
@@ -154,7 +155,7 @@ def commit(date_str):
     stamp = datetime.now(BEIJING).strftime("%Y-%m-%dT%H:%M:%S+08:00")
     env["GIT_AUTHOR_DATE"] = stamp
     env["GIT_COMMITTER_DATE"] = stamp
-    subprocess.run(["git", "add", "README.md", "daily/"], cwd=ROOT, check=True)
+    subprocess.run(["git", "add", "README.md", "README.zh-CN.md", "daily/"], cwd=ROOT, check=True)
     subprocess.run(
         ["git", "commit", "-m", f"daily: Show HN digest {date_str}"],
         cwd=ROOT, check=True, env=env,
@@ -186,8 +187,14 @@ def main():
         return
 
     README.write_text(splice(readme_text, f"{MARK_START}\n{digest}\n{MARK_END}"), encoding="utf-8")
+    if README_ZH.exists():
+        zh_text = README_ZH.read_text(encoding="utf-8")
+        if MARK_START in zh_text and MARK_END in zh_text:
+            README_ZH.write_text(splice(zh_text, f"{MARK_START}\n{digest}\n{MARK_END}"), encoding="utf-8")
+        else:
+            print(f"[warn] {README_ZH.name} 缺少 digest 标记区，跳过该文件", file=sys.stderr)
     append_archive(args.date, digest)
-    print(f"[ok] README 与归档已更新：{args.date}，入选 {len(hits)} 条")
+    print(f"[ok] README（中英）与归档已更新：{args.date}，入选 {len(hits)} 条")
     commit(args.date)
 
 
