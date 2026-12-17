@@ -9,18 +9,18 @@
 ## Today
 
 <!-- digest:start -->
-**2026-12-16**
+**2026-12-17**
 
-1. **[Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)](https://github.com/cleett/amda)** — 39 points · 5 comments · by cleett · [discuss](https://news.ycombinator.com/item?id=50906026)
-2. **[Show HN: Dedalus Machines – Putting the E back in EC2](https://news.ycombinator.com/item?id=50905886)** — 30 points · 9 comments · by windsor · [discuss](https://news.ycombinator.com/item?id=50905886)
-3. **[Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive](https://github.com/lymvista/DeskDive)** — 15 points · 1 comments · by lymvistan · [discuss](https://news.ycombinator.com/item?id=50905062)
-4. **[Show HN: Inflation Town – how money,supply and policy drive inflation](https://noisehuntlab.com/lab/inflation-town/)** — 10 points · 0 comments · by pankajti · [discuss](https://news.ycombinator.com/item?id=50898976)
-5. **[Show HN: Pzip – efficient, searchable compression for network packets](https://github.com/DelftThreatIntelligenceLab/pzip)** — 7 points · 1 comments · by djood · [discuss](https://news.ycombinator.com/item?id=50903193)
-6. **[Show HN: Gremlins – Go mutation testing that a coding agent can run end to end](https://gremlins.dev/0.9/usage/agents/)** — 7 points · 0 comments · by k3rn31 · [discuss](https://news.ycombinator.com/item?id=50900859)
-7. **[Show HN: CV Maker – a local-first job search app that works with Claude (MCP)](https://github.com/Tibab222/cvMaker)** — 6 points · 0 comments · by Tibab · [discuss](https://news.ycombinator.com/item?id=50905802)
-8. **[Show HN: CADground – open-source 3D agent harness for real world scans](https://github.com/flatlogic/cadground)** — 6 points · 0 comments · by PhilipDaineko · [discuss](https://news.ycombinator.com/item?id=50903628)
-9. **[Show HN: Renference – fast inferrence of Qwen4-35B on R9700](https://radicle.dpc.pw/nodes/radicle.dpc.pw/rad:z2L45WkPes8KgaUZxLP1x27buvydm)** — 6 points · 0 comments · by dpc_01234 · [discuss](https://news.ycombinator.com/item?id=50897834)
-10. **[Show HN: Ocelot – Compiled programming language for modelling programs with FSP](https://github.com/ocelotlang/ocelot)** — 5 points · 0 comments · by tiggerlicious · [discuss](https://news.ycombinator.com/item?id=50910147)
+1. **[Show HN: I'm 80 and built a wisdom playground with AI](https://wisdomtable.ai/)** — 267 points · 59 comments · by pmandelstein · [discuss](https://news.ycombinator.com/item?id=50927560)
+2. **[Show HN: I made a Gmail extension that finds out the person behind an email](https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd)** — 105 points · 6 comments · by coding-maniac · [discuss](https://news.ycombinator.com/item?id=50919111)
+3. **[Show HN: A relief map you can pour water on](https://tactile.earth/cloudburst/)** — 81 points · 13 comments · by andyszy · [discuss](https://news.ycombinator.com/item?id=50924255)
+4. **[Show HN: WikiTV – Watch any Wikipedia article as a live-generated TV show](https://television.wiki/)** — 17 points · 17 comments · by albtaiuti · [discuss](https://news.ycombinator.com/item?id=50916764)
+5. **[Show HN: Arden, open-source, local-first personal agent for Mac](https://github.com/arden-hq/arden)** — 12 points · 1 comments · by pos1mortem · [discuss](https://news.ycombinator.com/item?id=50927116)
+6. **[Show HN: Media Search – Offline semantic search for Android (EmbeddingGemma 2)](https://github.com/sohamw03/media-search)** — 11 points · 1 comments · by sohamw03 · [discuss](https://news.ycombinator.com/item?id=50923482)
+7. **[Show HN: Pocket Models – Nostalgic Open-World AI Model Catching Game](https://pocketmodels.riskgaming.com/welcome)** — 7 points · 0 comments · by dancric · [discuss](https://news.ycombinator.com/item?id=50922709)
+8. **[Show HN: Pam – Native PHP runtime for servers, desktop and mobile apps](https://github.com/push-in/pam)** — 6 points · 2 comments · by davidbalbino · [discuss](https://news.ycombinator.com/item?id=50920485)
+9. **[Show HN: PolyAct – A coding agent that works on multiple tasks in parallel](https://github.com/ringlochid/polyact-cli)** — 6 points · 0 comments · by ringlochid · [discuss](https://news.ycombinator.com/item?id=50926652)
+10. **[Show HN: Relay – Open-source Postman/Bruno alternative for Mac written in Swift](https://relayhttp.com)** — 6 points · 0 comments · by harrisonhope · [discuss](https://news.ycombinator.com/item?id=50921514)
 <!-- digest:end -->
 
 > Rules: Show HN posts from the last 24 hours above a points threshold, Top 10 by score, fewer if fewer qualify.
