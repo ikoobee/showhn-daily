@@ -9,18 +9,18 @@
 ## Today
 
 <!-- digest:start -->
-**2026-12-17**
+**2026-12-18**
 
-1. **[Show HN: I'm 80 and built a wisdom playground with AI](https://wisdomtable.ai/)** — 267 points · 59 comments · by pmandelstein · [discuss](https://news.ycombinator.com/item?id=50927560)
-2. **[Show HN: I made a Gmail extension that finds out the person behind an email](https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd)** — 105 points · 6 comments · by coding-maniac · [discuss](https://news.ycombinator.com/item?id=50919111)
-3. **[Show HN: A relief map you can pour water on](https://tactile.earth/cloudburst/)** — 81 points · 13 comments · by andyszy · [discuss](https://news.ycombinator.com/item?id=50924255)
-4. **[Show HN: WikiTV – Watch any Wikipedia article as a live-generated TV show](https://television.wiki/)** — 17 points · 17 comments · by albtaiuti · [discuss](https://news.ycombinator.com/item?id=50916764)
-5. **[Show HN: Arden, open-source, local-first personal agent for Mac](https://github.com/arden-hq/arden)** — 12 points · 1 comments · by pos1mortem · [discuss](https://news.ycombinator.com/item?id=50927116)
-6. **[Show HN: Media Search – Offline semantic search for Android (EmbeddingGemma 2)](https://github.com/sohamw03/media-search)** — 11 points · 1 comments · by sohamw03 · [discuss](https://news.ycombinator.com/item?id=50923482)
-7. **[Show HN: Pocket Models – Nostalgic Open-World AI Model Catching Game](https://pocketmodels.riskgaming.com/welcome)** — 7 points · 0 comments · by dancric · [discuss](https://news.ycombinator.com/item?id=50922709)
-8. **[Show HN: Pam – Native PHP runtime for servers, desktop and mobile apps](https://github.com/push-in/pam)** — 6 points · 2 comments · by davidbalbino · [discuss](https://news.ycombinator.com/item?id=50920485)
-9. **[Show HN: PolyAct – A coding agent that works on multiple tasks in parallel](https://github.com/ringlochid/polyact-cli)** — 6 points · 0 comments · by ringlochid · [discuss](https://news.ycombinator.com/item?id=50926652)
-10. **[Show HN: Relay – Open-source Postman/Bruno alternative for Mac written in Swift](https://relayhttp.com)** — 6 points · 0 comments · by harrisonhope · [discuss](https://news.ycombinator.com/item?id=50921514)
+1. **[Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed](https://github.com/FedNazar/KittenRed)** — 66 points · 20 comments · by FedNazar · [discuss](https://news.ycombinator.com/item?id=50944081)
+2. **[Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins/)** — 63 points · 9 comments · by weidlingc · [discuss](https://news.ycombinator.com/item?id=50943885)
+3. **[Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM](https://openii.gs/)** — 55 points · 18 comments · by justanother · [discuss](https://news.ycombinator.com/item?id=50936289)
+4. **[Show HN: Whiteboard (YC W26) – code review for the 10k-line PR](https://whiteboard.build/)** — 49 points · 19 comments · by sidharthkmenon · [discuss](https://news.ycombinator.com/item?id=50941287)
+5. **[Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench](https://www.impulselabs.ai/)** — 29 points · 3 comments · by ecballer17 · [discuss](https://news.ycombinator.com/item?id=50936869)
+6. **[Show HN: Gta4-reversed – Clean-room C++20 runtime reimplementation of GTA IV](https://github.com/master4824/gta4-reversed)** — 14 points · 3 comments · by master48 · [discuss](https://news.ycombinator.com/item?id=50939675)
+7. **[Show HN: Dotplane, SQL editor with built-in data analysis](https://dotplane.ai/app)** — 11 points · 6 comments · by recp · [discuss](https://news.ycombinator.com/item?id=50944071)
+8. **[Show HN: We ported our full desktop email client to terminal, because why not?](https://mattermail.app/terminal)** — 10 points · 4 comments · by leonaves · [discuss](https://news.ycombinator.com/item?id=50941198)
+9. **[Show HN: I read 42,793 Steam demo pages; over 1 in 5 disclose generative AI](https://github.com/inoion/Stream-Next-Fest)** — 9 points · 2 comments · by inoion · [discuss](https://news.ycombinator.com/item?id=50933884)
+10. **[Show HN: Evatype: English Fonts Derived from Neon Genesis Evangelion](https://evatype.dev/)** — 7 points · 6 comments · by acheong08 · [discuss](https://news.ycombinator.com/item?id=50937635)
 <!-- digest:end -->
 
 > Rules: Show HN posts from the last 24 hours above a points threshold, Top 10 by score, fewer if fewer qualify.
