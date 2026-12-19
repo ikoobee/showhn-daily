@@ -9,18 +9,18 @@
 ## Today
 
 <!-- digest:start -->
-**2026-12-18**
+**2026-12-19**
 
-1. **[Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed](https://github.com/FedNazar/KittenRed)** — 66 points · 20 comments · by FedNazar · [discuss](https://news.ycombinator.com/item?id=50944081)
-2. **[Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins/)** — 63 points · 9 comments · by weidlingc · [discuss](https://news.ycombinator.com/item?id=50943885)
-3. **[Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM](https://openii.gs/)** — 55 points · 18 comments · by justanother · [discuss](https://news.ycombinator.com/item?id=50936289)
-4. **[Show HN: Whiteboard (YC W26) – code review for the 10k-line PR](https://whiteboard.build/)** — 49 points · 19 comments · by sidharthkmenon · [discuss](https://news.ycombinator.com/item?id=50941287)
-5. **[Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench](https://www.impulselabs.ai/)** — 29 points · 3 comments · by ecballer17 · [discuss](https://news.ycombinator.com/item?id=50936869)
-6. **[Show HN: Gta4-reversed – Clean-room C++20 runtime reimplementation of GTA IV](https://github.com/master4824/gta4-reversed)** — 14 points · 3 comments · by master48 · [discuss](https://news.ycombinator.com/item?id=50939675)
-7. **[Show HN: Dotplane, SQL editor with built-in data analysis](https://dotplane.ai/app)** — 11 points · 6 comments · by recp · [discuss](https://news.ycombinator.com/item?id=50944071)
-8. **[Show HN: We ported our full desktop email client to terminal, because why not?](https://mattermail.app/terminal)** — 10 points · 4 comments · by leonaves · [discuss](https://news.ycombinator.com/item?id=50941198)
-9. **[Show HN: I read 42,793 Steam demo pages; over 1 in 5 disclose generative AI](https://github.com/inoion/Stream-Next-Fest)** — 9 points · 2 comments · by inoion · [discuss](https://news.ycombinator.com/item?id=50933884)
-10. **[Show HN: Evatype: English Fonts Derived from Neon Genesis Evangelion](https://evatype.dev/)** — 7 points · 6 comments · by acheong08 · [discuss](https://news.ycombinator.com/item?id=50937635)
+1. **[Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp)** — 283 points · 86 comments · by V3sr · [discuss](https://news.ycombinator.com/item?id=50956530)
+2. **[Show HN: Fredrin.com – The Multiplayer Software Factory](https://www.fredrin.com)** — 47 points · 35 comments · by jaequery · [discuss](https://news.ycombinator.com/item?id=50948678)
+3. **[Show HN: Femto – Pico CSS rewritten as vanilla CSS](https://femto.style)** — 18 points · 1 comments · by xd1936 · [discuss](https://news.ycombinator.com/item?id=50953660)
+4. **[Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep](https://valuationvertigo.com)** — 14 points · 3 comments · by oron · [discuss](https://news.ycombinator.com/item?id=50949528)
+5. **[Show HN: WiseTom, a personal tutor that helps you learn and remember anything](https://wisetom.com/practice/)** — 13 points · 6 comments · by learningcadence · [discuss](https://news.ycombinator.com/item?id=50948957)
+6. **[Show HN: Assert – A new way to review software](https://news.ycombinator.com/item?id=50957838)** — 10 points · 11 comments · by devinplumb · [discuss](https://news.ycombinator.com/item?id=50957838)
+7. **[Show HN: I built a calendar where to-do list is part of the event](https://apps.apple.com/ph/app/daily-planner-zesfy/id6479947874)** — 8 points · 7 comments · by whyinside · [discuss](https://news.ycombinator.com/item?id=50951007)
+8. **[Show HN: OCR Arena, the fastest way to benchmark OCR](https://www.ocrarena.ai)** — 7 points · 2 comments · by vdub · [discuss](https://news.ycombinator.com/item?id=50955089)
+9. **[Show HN: Formal Verification for TypeScript](https://news.ycombinator.com/item?id=50954111)** — 7 points · 1 comments · by aidenyb · [discuss](https://news.ycombinator.com/item?id=50954111)
+10. **[Show HN: Which way should your coffee lid hole point?](https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html)** — 7 points · 1 comments · by msuvakov · [discuss](https://news.ycombinator.com/item?id=50952125)
 <!-- digest:end -->
 
 > Rules: Show HN posts from the last 24 hours above a points threshold, Top 10 by score, fewer if fewer qualify.
