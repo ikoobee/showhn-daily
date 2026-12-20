@@ -9,18 +9,17 @@
 ## Today
 
 <!-- digest:start -->
-**2026-12-19**
+**2026-12-20**
 
-1. **[Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp)** — 283 points · 86 comments · by V3sr · [discuss](https://news.ycombinator.com/item?id=50956530)
-2. **[Show HN: Fredrin.com – The Multiplayer Software Factory](https://www.fredrin.com)** — 47 points · 35 comments · by jaequery · [discuss](https://news.ycombinator.com/item?id=50948678)
-3. **[Show HN: Femto – Pico CSS rewritten as vanilla CSS](https://femto.style)** — 18 points · 1 comments · by xd1936 · [discuss](https://news.ycombinator.com/item?id=50953660)
-4. **[Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep](https://valuationvertigo.com)** — 14 points · 3 comments · by oron · [discuss](https://news.ycombinator.com/item?id=50949528)
-5. **[Show HN: WiseTom, a personal tutor that helps you learn and remember anything](https://wisetom.com/practice/)** — 13 points · 6 comments · by learningcadence · [discuss](https://news.ycombinator.com/item?id=50948957)
-6. **[Show HN: Assert – A new way to review software](https://news.ycombinator.com/item?id=50957838)** — 10 points · 11 comments · by devinplumb · [discuss](https://news.ycombinator.com/item?id=50957838)
-7. **[Show HN: I built a calendar where to-do list is part of the event](https://apps.apple.com/ph/app/daily-planner-zesfy/id6479947874)** — 8 points · 7 comments · by whyinside · [discuss](https://news.ycombinator.com/item?id=50951007)
-8. **[Show HN: OCR Arena, the fastest way to benchmark OCR](https://www.ocrarena.ai)** — 7 points · 2 comments · by vdub · [discuss](https://news.ycombinator.com/item?id=50955089)
-9. **[Show HN: Formal Verification for TypeScript](https://news.ycombinator.com/item?id=50954111)** — 7 points · 1 comments · by aidenyb · [discuss](https://news.ycombinator.com/item?id=50954111)
-10. **[Show HN: Which way should your coffee lid hole point?](https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html)** — 7 points · 1 comments · by msuvakov · [discuss](https://news.ycombinator.com/item?id=50952125)
+1. **[Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip](https://github.com/gianklug/esp-dect)** — 54 points · 10 comments · by coderion · [discuss](https://news.ycombinator.com/item?id=50972864)
+2. **[Show HN: A live map of what your agents are doing](https://github.com/ktataa/patchbay)** — 26 points · 8 comments · by bazzouka · [discuss](https://news.ycombinator.com/item?id=50964416)
+3. **[Show HN: Infinite Christmas Tree Zoom](https://antoinemopa.github.io/tree-2026/?m=eyJ0IjoiTWVycnkgQ2hyaXN0bWFzIEhOISIsImIiOiIifQ)** — 14 points · 8 comments · by antoineMoPa · [discuss](https://news.ycombinator.com/item?id=50970661)
+4. **[Show HN: Voxel Car Game (WebGL)](https://nergal.se)** — 11 points · 11 comments · by nergal · [discuss](https://news.ycombinator.com/item?id=50963595)
+5. **[Show HN: Color Matching Game – How accurately can you mix colors by eye?](https://colormatchinggame.app/)** — 7 points · 4 comments · by zhifenzhu · [discuss](https://news.ycombinator.com/item?id=50972852)
+6. **[Show HN: Lambda VPN – A Mac VPN Using AWS Lambda or Google Runner](https://github.com/jonclegg/lambda-vpn)** — 6 points · 4 comments · by thefourthchime · [discuss](https://news.ycombinator.com/item?id=50970920)
+7. **[Show HN: Your Website Through a Buyer's Eyes](https://arcglass.io/review/)** — 5 points · 1 comments · by alladi-arcglass · [discuss](https://news.ycombinator.com/item?id=50967275)
+8. **[Show HN: Hyper-Palace 4D – Real-time 4D walkthrough in one HTML file](https://github.com/jeboldman-rgb/hyper-palace-4d)** — 5 points · 0 comments · by Jeboldman · [discuss](https://news.ycombinator.com/item?id=50970312)
+9. **[Show HN: Generate clip-art word posters from 2005](https://postermaker2000.com/)** — 5 points · 0 comments · by Jean-Philipe · [discuss](https://news.ycombinator.com/item?id=50968596)
 <!-- digest:end -->
 
 > Rules: Show HN posts from the last 24 hours above a points threshold, Top 10 by score, fewer if fewer qualify.
