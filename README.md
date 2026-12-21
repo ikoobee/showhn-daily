@@ -9,17 +9,18 @@
 ## Today
 
 <!-- digest:start -->
-**2026-12-20**
+**2026-12-21**
 
-1. **[Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip](https://github.com/gianklug/esp-dect)** — 54 points · 10 comments · by coderion · [discuss](https://news.ycombinator.com/item?id=50972864)
-2. **[Show HN: A live map of what your agents are doing](https://github.com/ktataa/patchbay)** — 26 points · 8 comments · by bazzouka · [discuss](https://news.ycombinator.com/item?id=50964416)
-3. **[Show HN: Infinite Christmas Tree Zoom](https://antoinemopa.github.io/tree-2026/?m=eyJ0IjoiTWVycnkgQ2hyaXN0bWFzIEhOISIsImIiOiIifQ)** — 14 points · 8 comments · by antoineMoPa · [discuss](https://news.ycombinator.com/item?id=50970661)
-4. **[Show HN: Voxel Car Game (WebGL)](https://nergal.se)** — 11 points · 11 comments · by nergal · [discuss](https://news.ycombinator.com/item?id=50963595)
-5. **[Show HN: Color Matching Game – How accurately can you mix colors by eye?](https://colormatchinggame.app/)** — 7 points · 4 comments · by zhifenzhu · [discuss](https://news.ycombinator.com/item?id=50972852)
-6. **[Show HN: Lambda VPN – A Mac VPN Using AWS Lambda or Google Runner](https://github.com/jonclegg/lambda-vpn)** — 6 points · 4 comments · by thefourthchime · [discuss](https://news.ycombinator.com/item?id=50970920)
-7. **[Show HN: Your Website Through a Buyer's Eyes](https://arcglass.io/review/)** — 5 points · 1 comments · by alladi-arcglass · [discuss](https://news.ycombinator.com/item?id=50967275)
-8. **[Show HN: Hyper-Palace 4D – Real-time 4D walkthrough in one HTML file](https://github.com/jeboldman-rgb/hyper-palace-4d)** — 5 points · 0 comments · by Jeboldman · [discuss](https://news.ycombinator.com/item?id=50970312)
-9. **[Show HN: Generate clip-art word posters from 2005](https://postermaker2000.com/)** — 5 points · 0 comments · by Jean-Philipe · [discuss](https://news.ycombinator.com/item?id=50968596)
+1. **[Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)** — 458 points · 197 comments · by johndamaia · [discuss](https://news.ycombinator.com/item?id=50975131)
+2. **[Show HN: Open list of 51 direct cancellation links and refund dispute scripts](https://github.com/hitxueliang/cancel-without-pain)** — 148 points · 14 comments · by JiachengMiao25 · [discuss](https://news.ycombinator.com/item?id=50977377)
+3. **[Show HN: Vespin – a Slack style workspace for coding agents](https://vespin.dev/)** — 12 points · 16 comments · by dean_stratakos · [discuss](https://news.ycombinator.com/item?id=50978303)
+4. **[Show HN: A City Builder Game](https://tiberava.online/)** — 8 points · 2 comments · by gptwizard · [discuss](https://news.ycombinator.com/item?id=50977137)
+5. **[Show HN: Motionscript – open-source motion graphics for humans and AI agents](https://motionscript.dev)** — 6 points · 5 comments · by kevinoliveira · [discuss](https://news.ycombinator.com/item?id=50980645)
+6. **[Show HN: Sourcing All Marian McPartland Piano Jazz Episodes](https://pianojazz.nyc)** — 6 points · 2 comments · by seedlessmike · [discuss](https://news.ycombinator.com/item?id=50979748)
+7. **[Show HN: I built a narrative game about running a thrift shop in early 2000s](https://store.steampowered.com/app/2961120/Shop_Crush/)** — 6 points · 2 comments · by hollowlimb · [discuss](https://news.ycombinator.com/item?id=50975399)
+8. **[Show HN: I designed a nonogram-crossword hybrid to improve my kid's handwriting](https://nounogram.com/)** — 6 points · 0 comments · by kristjan · [discuss](https://news.ycombinator.com/item?id=50980259)
+9. **[Show HN: Kanon – the Oberon for algorithmic composition of symbolic music](https://news.ycombinator.com/item?id=50976084)** — 6 points · 0 comments · by Rochus · [discuss](https://news.ycombinator.com/item?id=50976084)
+10. **[Show HN: A low-cost Frame.io replacement, pay-by-use (and the Future of SaaS)](https://news.ycombinator.com/item?id=50983673)** — 5 points · 4 comments · by somid3 · [discuss](https://news.ycombinator.com/item?id=50983673)
 <!-- digest:end -->
 
 > Rules: Show HN posts from the last 24 hours above a points threshold, Top 10 by score, fewer if fewer qualify.
