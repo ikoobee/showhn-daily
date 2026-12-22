@@ -9,18 +9,18 @@
 ## Today
 
 <!-- digest:start -->
-**2026-12-21**
+**2026-12-22**
 
-1. **[Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)** — 458 points · 197 comments · by johndamaia · [discuss](https://news.ycombinator.com/item?id=50975131)
-2. **[Show HN: Open list of 51 direct cancellation links and refund dispute scripts](https://github.com/hitxueliang/cancel-without-pain)** — 148 points · 14 comments · by JiachengMiao25 · [discuss](https://news.ycombinator.com/item?id=50977377)
-3. **[Show HN: Vespin – a Slack style workspace for coding agents](https://vespin.dev/)** — 12 points · 16 comments · by dean_stratakos · [discuss](https://news.ycombinator.com/item?id=50978303)
-4. **[Show HN: A City Builder Game](https://tiberava.online/)** — 8 points · 2 comments · by gptwizard · [discuss](https://news.ycombinator.com/item?id=50977137)
-5. **[Show HN: Motionscript – open-source motion graphics for humans and AI agents](https://motionscript.dev)** — 6 points · 5 comments · by kevinoliveira · [discuss](https://news.ycombinator.com/item?id=50980645)
-6. **[Show HN: Sourcing All Marian McPartland Piano Jazz Episodes](https://pianojazz.nyc)** — 6 points · 2 comments · by seedlessmike · [discuss](https://news.ycombinator.com/item?id=50979748)
-7. **[Show HN: I built a narrative game about running a thrift shop in early 2000s](https://store.steampowered.com/app/2961120/Shop_Crush/)** — 6 points · 2 comments · by hollowlimb · [discuss](https://news.ycombinator.com/item?id=50975399)
-8. **[Show HN: I designed a nonogram-crossword hybrid to improve my kid's handwriting](https://nounogram.com/)** — 6 points · 0 comments · by kristjan · [discuss](https://news.ycombinator.com/item?id=50980259)
-9. **[Show HN: Kanon – the Oberon for algorithmic composition of symbolic music](https://news.ycombinator.com/item?id=50976084)** — 6 points · 0 comments · by Rochus · [discuss](https://news.ycombinator.com/item?id=50976084)
-10. **[Show HN: A low-cost Frame.io replacement, pay-by-use (and the Future of SaaS)](https://news.ycombinator.com/item?id=50983673)** — 5 points · 4 comments · by somid3 · [discuss](https://news.ycombinator.com/item?id=50983673)
+1. **[Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS](https://mesmer.tools/free-tools/tts-generator)** — 148 points · 29 comments · by mesmertech · [discuss](https://news.ycombinator.com/item?id=51000025)
+2. **[Show HN: Free EU stock prices API thanks to EU reg. MiFID II](https://sparcero.com/apis/eu-uk-exchanges/)** — 136 points · 15 comments · by janmo · [discuss](https://news.ycombinator.com/item?id=50987780)
+3. **[Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse)** — 62 points · 5 comments · by kristopolous · [discuss](https://news.ycombinator.com/item?id=51001491)
+4. **[Show HN: macOS WiFi connectivity sucks, I build an app to fix that](https://github.com/samarkandiy/MacOS-WiFi-optimizer)** — 9 points · 0 comments · by novateg · [discuss](https://news.ycombinator.com/item?id=50993102)
+5. **[Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat](https://github.com/NoyceDev/noyce)** — 8 points · 2 comments · by mwahaj36 · [discuss](https://news.ycombinator.com/item?id=50989640)
+6. **[Show HN: Open-source RTS game Beyond All Reason running in the browser](https://bar.snowtarn.dev/replays)** — 8 points · 0 comments · by kylling · [discuss](https://news.ycombinator.com/item?id=50989471)
+7. **[Show HN: I trained a tiny 99 KB model to extract articles from messy HTML](https://webxtract.taekim.dev/)** — 7 points · 1 comments · by tk90 · [discuss](https://news.ycombinator.com/item?id=50994974)
+8. **[Show HN: Chmig – migrate Postgres without WAL access](https://github.com/ClickHouse/chmig)** — 6 points · 0 comments · by saisrirampur · [discuss](https://news.ycombinator.com/item?id=50993488)
+9. **[Show HN: I got tired of GitHub Actions billing so I implemented GitLab's job API](https://www.araelespinosa.dev/blog/gciwog-gitlab-ci-without-gitlab)** — 5 points · 2 comments · by cl8dep · [discuss](https://news.ycombinator.com/item?id=50994108)
+10. **[Show HN: Keyvalstore – A simple HTTP based key-value store](https://keyvalstore.com/)** — 5 points · 1 comments · by bakli · [discuss](https://news.ycombinator.com/item?id=51003180)
 <!-- digest:end -->
 
 > Rules: Show HN posts from the last 24 hours above a points threshold, Top 10 by score, fewer if fewer qualify.
