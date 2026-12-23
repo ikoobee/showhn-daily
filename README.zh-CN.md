@@ -11,18 +11,18 @@
 ## 今日精选
 
 <!-- digest:start -->
-**2026-12-22**
+**2026-12-23**
 
-1. **[Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS](https://mesmer.tools/free-tools/tts-generator)** — 148 points · 29 comments · by mesmertech · [discuss](https://news.ycombinator.com/item?id=51000025)
-2. **[Show HN: Free EU stock prices API thanks to EU reg. MiFID II](https://sparcero.com/apis/eu-uk-exchanges/)** — 136 points · 15 comments · by janmo · [discuss](https://news.ycombinator.com/item?id=50987780)
-3. **[Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse)** — 62 points · 5 comments · by kristopolous · [discuss](https://news.ycombinator.com/item?id=51001491)
-4. **[Show HN: macOS WiFi connectivity sucks, I build an app to fix that](https://github.com/samarkandiy/MacOS-WiFi-optimizer)** — 9 points · 0 comments · by novateg · [discuss](https://news.ycombinator.com/item?id=50993102)
-5. **[Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat](https://github.com/NoyceDev/noyce)** — 8 points · 2 comments · by mwahaj36 · [discuss](https://news.ycombinator.com/item?id=50989640)
-6. **[Show HN: Open-source RTS game Beyond All Reason running in the browser](https://bar.snowtarn.dev/replays)** — 8 points · 0 comments · by kylling · [discuss](https://news.ycombinator.com/item?id=50989471)
-7. **[Show HN: I trained a tiny 99 KB model to extract articles from messy HTML](https://webxtract.taekim.dev/)** — 7 points · 1 comments · by tk90 · [discuss](https://news.ycombinator.com/item?id=50994974)
-8. **[Show HN: Chmig – migrate Postgres without WAL access](https://github.com/ClickHouse/chmig)** — 6 points · 0 comments · by saisrirampur · [discuss](https://news.ycombinator.com/item?id=50993488)
-9. **[Show HN: I got tired of GitHub Actions billing so I implemented GitLab's job API](https://www.araelespinosa.dev/blog/gciwog-gitlab-ci-without-gitlab)** — 5 points · 2 comments · by cl8dep · [discuss](https://news.ycombinator.com/item?id=50994108)
-10. **[Show HN: Keyvalstore – A simple HTTP based key-value store](https://keyvalstore.com/)** — 5 points · 1 comments · by bakli · [discuss](https://news.ycombinator.com/item?id=51003180)
+1. **[Show HN: Native macOS Immich App](https://semblense.ricobeck.de)** — 89 points · 25 comments · by ricobecks · [discuss](https://news.ycombinator.com/item?id=51008514)
+2. **[Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control](https://apollo.rokas.dev/)** — 71 points · 35 comments · by prototo3 · [discuss](https://news.ycombinator.com/item?id=51006898)
+3. **[Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown](https://github.com/mr-karan/paraph)** — 61 points · 12 comments · by mr-karan · [discuss](https://news.ycombinator.com/item?id=51010129)
+4. **[Show HN: Walk through Apple's first office](https://www.designshippers.com/apple/#walk)** — 55 points · 7 comments · by krm01 · [discuss](https://news.ycombinator.com/item?id=51010356)
+5. **[Show HN: Hyvector – a modern SVG editor, released at the worst possible time](https://news.ycombinator.com/item?id=51003559)** — 46 points · 15 comments · by jansan · [discuss](https://news.ycombinator.com/item?id=51003559)
+6. **[Show HN: Lone Lisp, a Freestanding Lisp for Linux](https://github.com/lone-lang/lone)** — 44 points · 12 comments · by matheusmoreira · [discuss](https://news.ycombinator.com/item?id=51011417)
+7. **[Show HN: Self-hosted web scraping engine that bypasses any captcha and challenge](https://github.com/germondai/trawl)** — 27 points · 13 comments · by germondai · [discuss](https://news.ycombinator.com/item?id=51013633)
+8. **[Show HN: Counting tree rotations without rotating the tree](https://enesunal.github.io/19states/)** — 23 points · 1 comments · by enesunal · [discuss](https://news.ycombinator.com/item?id=51009572)
+9. **[Show HN: Kitbash-UI, UI component library for your software dev factories](https://github.com/plattegruber/kitbash-ui)** — 21 points · 3 comments · by pgruber · [discuss](https://news.ycombinator.com/item?id=51017713)
+10. **[Show HN: A benchmark for Libc string/memory functions](https://github.com/ClickHouse/libcBench)** — 21 points · 0 comments · by zX41ZdbW · [discuss](https://news.ycombinator.com/item?id=51007158)
 <!-- digest:end -->
 
 > 规则：过去 24 小时内、达到分数门槛的 Show HN，按热度取 Top 10，不足则照实少列。
