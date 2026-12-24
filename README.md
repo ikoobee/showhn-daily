@@ -9,18 +9,18 @@
 ## Today
 
 <!-- digest:start -->
-**2026-12-23**
+**2026-12-24**
 
-1. **[Show HN: Native macOS Immich App](https://semblense.ricobeck.de)** — 89 points · 25 comments · by ricobecks · [discuss](https://news.ycombinator.com/item?id=51008514)
-2. **[Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control](https://apollo.rokas.dev/)** — 71 points · 35 comments · by prototo3 · [discuss](https://news.ycombinator.com/item?id=51006898)
-3. **[Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown](https://github.com/mr-karan/paraph)** — 61 points · 12 comments · by mr-karan · [discuss](https://news.ycombinator.com/item?id=51010129)
-4. **[Show HN: Walk through Apple's first office](https://www.designshippers.com/apple/#walk)** — 55 points · 7 comments · by krm01 · [discuss](https://news.ycombinator.com/item?id=51010356)
-5. **[Show HN: Hyvector – a modern SVG editor, released at the worst possible time](https://news.ycombinator.com/item?id=51003559)** — 46 points · 15 comments · by jansan · [discuss](https://news.ycombinator.com/item?id=51003559)
-6. **[Show HN: Lone Lisp, a Freestanding Lisp for Linux](https://github.com/lone-lang/lone)** — 44 points · 12 comments · by matheusmoreira · [discuss](https://news.ycombinator.com/item?id=51011417)
-7. **[Show HN: Self-hosted web scraping engine that bypasses any captcha and challenge](https://github.com/germondai/trawl)** — 27 points · 13 comments · by germondai · [discuss](https://news.ycombinator.com/item?id=51013633)
-8. **[Show HN: Counting tree rotations without rotating the tree](https://enesunal.github.io/19states/)** — 23 points · 1 comments · by enesunal · [discuss](https://news.ycombinator.com/item?id=51009572)
-9. **[Show HN: Kitbash-UI, UI component library for your software dev factories](https://github.com/plattegruber/kitbash-ui)** — 21 points · 3 comments · by pgruber · [discuss](https://news.ycombinator.com/item?id=51017713)
-10. **[Show HN: A benchmark for Libc string/memory functions](https://github.com/ClickHouse/libcBench)** — 21 points · 0 comments · by zX41ZdbW · [discuss](https://news.ycombinator.com/item?id=51007158)
+1. **[Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)** — 428 points · 195 comments · by hubraumhugo · [discuss](https://news.ycombinator.com/item?id=51026332)
+2. **[Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)** — 318 points · 97 comments · by erfanzar · [discuss](https://news.ycombinator.com/item?id=51022963)
+3. **[Show HN: Cubicles](https://karimmaassen.com/cubicles/)** — 52 points · 25 comments · by karimmaassen · [discuss](https://news.ycombinator.com/item?id=51021826)
+4. **[Show HN: Jade – A local-first Markdown workspace for humans and AI agents](https://github.com/ianchitdas/Jade)** — 18 points · 7 comments · by anchit555 · [discuss](https://news.ycombinator.com/item?id=51022099)
+5. **[Show HN: HN Wrapped 2026](https://hn-wrapped.kadoa.com)** — 16 points · 1 comments · by hubraumhugo · [discuss](https://news.ycombinator.com/item?id=51023598)
+6. **[Show HN: Ski simulator in the Swiss Alps (real geo data)](https://games.appbrain.com/game/ski)** — 11 points · 9 comments · by uwemaurer · [discuss](https://news.ycombinator.com/item?id=51026102)
+7. **[Show HN: I log AI outages, breaches, CVEs, capability, etc. from 170 sources](https://singularityrecord.com)** — 9 points · 2 comments · by thallaran · [discuss](https://news.ycombinator.com/item?id=51025861)
+8. **[Show HN: Building is easy now. Knowing what to build isn't.Shipquest fixes that](https://shipquest.app/)** — 7 points · 3 comments · by Quise2003 · [discuss](https://news.ycombinator.com/item?id=51020646)
+9. **[Show HN: Say Sans – see how English sounds](https://adam.am/saysans/)** — 6 points · 1 comments · by adammiribyan · [discuss](https://news.ycombinator.com/item?id=51028540)
+10. **[Show HN: Pinnacle OS – An OS for phones, written from scratch in Rust](https://pinnacle-os.eu)** — 6 points · 1 comments · by jvanveen · [discuss](https://news.ycombinator.com/item?id=51022740)
 <!-- digest:end -->
 
 > Rules: Show HN posts from the last 24 hours above a points threshold, Top 10 by score, fewer if fewer qualify.
