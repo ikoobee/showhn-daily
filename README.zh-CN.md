@@ -11,18 +11,18 @@
 ## 今日精选
 
 <!-- digest:start -->
-**2026-12-24**
+**2026-12-25**
 
-1. **[Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)** — 428 points · 195 comments · by hubraumhugo · [discuss](https://news.ycombinator.com/item?id=51026332)
-2. **[Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)** — 318 points · 97 comments · by erfanzar · [discuss](https://news.ycombinator.com/item?id=51022963)
-3. **[Show HN: Cubicles](https://karimmaassen.com/cubicles/)** — 52 points · 25 comments · by karimmaassen · [discuss](https://news.ycombinator.com/item?id=51021826)
-4. **[Show HN: Jade – A local-first Markdown workspace for humans and AI agents](https://github.com/ianchitdas/Jade)** — 18 points · 7 comments · by anchit555 · [discuss](https://news.ycombinator.com/item?id=51022099)
-5. **[Show HN: HN Wrapped 2026](https://hn-wrapped.kadoa.com)** — 16 points · 1 comments · by hubraumhugo · [discuss](https://news.ycombinator.com/item?id=51023598)
-6. **[Show HN: Ski simulator in the Swiss Alps (real geo data)](https://games.appbrain.com/game/ski)** — 11 points · 9 comments · by uwemaurer · [discuss](https://news.ycombinator.com/item?id=51026102)
-7. **[Show HN: I log AI outages, breaches, CVEs, capability, etc. from 170 sources](https://singularityrecord.com)** — 9 points · 2 comments · by thallaran · [discuss](https://news.ycombinator.com/item?id=51025861)
-8. **[Show HN: Building is easy now. Knowing what to build isn't.Shipquest fixes that](https://shipquest.app/)** — 7 points · 3 comments · by Quise2003 · [discuss](https://news.ycombinator.com/item?id=51020646)
-9. **[Show HN: Say Sans – see how English sounds](https://adam.am/saysans/)** — 6 points · 1 comments · by adammiribyan · [discuss](https://news.ycombinator.com/item?id=51028540)
-10. **[Show HN: Pinnacle OS – An OS for phones, written from scratch in Rust](https://pinnacle-os.eu)** — 6 points · 1 comments · by jvanveen · [discuss](https://news.ycombinator.com/item?id=51022740)
+1. **[Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti](https://mackgrenfell.com/berlin-wall)** — 264 points · 92 comments · by mektrik · [discuss](https://news.ycombinator.com/item?id=51035998)
+2. **[Show HN: BUSE – Block Devices in Userspace](https://github.com/guilt/buse)** — 77 points · 37 comments · by vkaku · [discuss](https://news.ycombinator.com/item?id=51037202)
+3. **[Show HN: Str – fast, Z3-verified x86-64 string library in a custom SIMD DSL](https://github.com/pg83/str)** — 16 points · 5 comments · by pg83 · [discuss](https://news.ycombinator.com/item?id=51036624)
+4. **[Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms](https://github.com/anthod0/fast-prompt-guard)** — 14 points · 3 comments · by ocherry6622 · [discuss](https://news.ycombinator.com/item?id=51039292)
+5. **[Show HN: Building an over-ambitious handheld virtual pet for my toddler](https://joshhummel.com/blog/mfvp/)** — 9 points · 1 comments · by jlh752 · [discuss](https://news.ycombinator.com/item?id=51036342)
+6. **[Show HN: Kestrel.gg – Race to solve crosswords or solve co-op with friends](https://kestrel.gg/)** — 8 points · 0 comments · by epanastasi · [discuss](https://news.ycombinator.com/item?id=51041004)
+7. **[Show HN: IGN featured our trailer [video]](https://www.youtube.com/watch?v=HmhwPYU-k7U)** — 6 points · 1 comments · by hollowlimb · [discuss](https://news.ycombinator.com/item?id=51041963)
+8. **[Show HN: Make Your Own Keystrokes](https://onekeystroke.com/sound-lab)** — 6 points · 1 comments · by s-xyz · [discuss](https://news.ycombinator.com/item?id=51037410)
+9. **[Show HN: Oncebitten – helps agents learn from errors and corrections](https://github.com/bcmyguest/oncebitten)** — 5 points · 3 comments · by bcmyguest · [discuss](https://news.ycombinator.com/item?id=51039128)
+10. **[Show HN: Scat, Forever](https://scat.greg.technology/)** — 5 points · 2 comments · by gregsadetsky · [discuss](https://news.ycombinator.com/item?id=51046862)
 <!-- digest:end -->
 
 > 规则：过去 24 小时内、达到分数门槛的 Show HN，按热度取 Top 10，不足则照实少列。
