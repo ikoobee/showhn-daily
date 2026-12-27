@@ -11,18 +11,18 @@
 ## 今日精选
 
 <!-- digest:start -->
-**2026-12-26**
+**2026-12-27**
 
-1. **[Show HN: Open-source Pixel Art games harness](https://pixelart.studio/)** — 87 points · 55 comments · by legocoder · [discuss](https://news.ycombinator.com/item?id=51048456)
-2. **[Show HN: Rejigged - New Designs from Technic sets you already own](https://rejigged.app/)** — 79 points · 22 comments · by watersb1323 · [discuss](https://news.ycombinator.com/item?id=51051252)
-3. **[Show HN: Rogue – Edit open-weight language models without using a refusal vector](https://github.com/italianconcerto/roguelm)** — 78 points · 10 comments · by johnnysilicio · [discuss](https://news.ycombinator.com/item?id=51051890)
-4. **[Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview](https://github.com/ErikHellman/kiri/)** — 59 points · 51 comments · by ehellman · [discuss](https://news.ycombinator.com/item?id=51051509)
-5. **[Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP](https://microsprite.com/)** — 49 points · 13 comments · by mighil · [discuss](https://news.ycombinator.com/item?id=51051388)
-6. **[Show HN: Swift Native – iOS and Android apps in Swift with hot reload](https://github.com/cl3m/swift-native)** — 42 points · 13 comments · by cl3m · [discuss](https://news.ycombinator.com/item?id=51049676)
-7. **[Show HN: "Full Weights" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel](https://github.com/cr0sh/leo-public)** — 35 points · 8 comments · by namjh · [discuss](https://news.ycombinator.com/item?id=51050915)
-8. **[Show HN: Zr – Ruby compiler written in Ruby](https://github.com/ryanseys/zr)** — 18 points · 3 comments · by ryanseys · [discuss](https://news.ycombinator.com/item?id=51054032)
-9. **[Show HN: Pinterest for Sideprojects](https://hacklab.so)** — 16 points · 4 comments · by mattbratos · [discuss](https://news.ycombinator.com/item?id=51050450)
-10. **[Show HN: I built a browser from scratch in blood](https://github.com/context-dot-dev/blood-browser)** — 10 points · 2 comments · by TheYahiaBakour · [discuss](https://news.ycombinator.com/item?id=51055207)
+1. **[Show HN: Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen)** — 242 points · 65 comments · by tuct · [discuss](https://news.ycombinator.com/item?id=51059526)
+2. **[Show HN: An ESP32 Car Gauge](https://github.com/zhengnanli/round-gauge)** — 60 points · 22 comments · by subtlemuffins · [discuss](https://news.ycombinator.com/item?id=51069573)
+3. **[Show HN: Last Page](https://last-page-game.vercel.app)** — 33 points · 20 comments · by Obi- · [discuss](https://news.ycombinator.com/item?id=51061284)
+4. **[Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes](https://github.com/RavenscarAI/WholeChip)** — 20 points · 5 comments · by barnabycarter · [discuss](https://news.ycombinator.com/item?id=51066633)
+5. **[Show HN: NYC Overworld – a 1:1 free-roam Manhattan in the browser](https://nycoverworld.volkopat.me)** — 18 points · 7 comments · by volkopat2 · [discuss](https://news.ycombinator.com/item?id=51065080)
+6. **[Show HN: LabStock – a marketplace for used and surplus lab equipment](https://www.labstock.shop/)** — 8 points · 1 comments · by jaskirat16 · [discuss](https://news.ycombinator.com/item?id=51070096)
+7. **[Show HN: Lodge – Open-source alternative to Palantir Foundry](https://github.com/lodge-data/lodge)** — 7 points · 2 comments · by 047mark · [discuss](https://news.ycombinator.com/item?id=51061624)
+8. **[Show HN: Monitoring My Happiness](https://vanhunteradams.com/Math/Journal/Journal.html)** — 7 points · 1 comments · by vha3 · [discuss](https://news.ycombinator.com/item?id=51065996)
+9. **[Show HN: Hammer Time – De-stress by breaking glassware](https://muv.io/hammer)** — 6 points · 5 comments · by fivesigma · [discuss](https://news.ycombinator.com/item?id=51060530)
+10. **[Show HN: Hacker News with the missing slop button](https://sloppy.news)** — 6 points · 0 comments · by remywang · [discuss](https://news.ycombinator.com/item?id=51071355)
 <!-- digest:end -->
 
 > 规则：过去 24 小时内、达到分数门槛的 Show HN，按热度取 Top 10，不足则照实少列。
