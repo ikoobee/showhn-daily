@@ -11,18 +11,18 @@
 ## 今日精选
 
 <!-- digest:start -->
-**2026-12-27**
+**2026-12-28**
 
-1. **[Show HN: Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen)** — 242 points · 65 comments · by tuct · [discuss](https://news.ycombinator.com/item?id=51059526)
-2. **[Show HN: An ESP32 Car Gauge](https://github.com/zhengnanli/round-gauge)** — 60 points · 22 comments · by subtlemuffins · [discuss](https://news.ycombinator.com/item?id=51069573)
-3. **[Show HN: Last Page](https://last-page-game.vercel.app)** — 33 points · 20 comments · by Obi- · [discuss](https://news.ycombinator.com/item?id=51061284)
-4. **[Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes](https://github.com/RavenscarAI/WholeChip)** — 20 points · 5 comments · by barnabycarter · [discuss](https://news.ycombinator.com/item?id=51066633)
-5. **[Show HN: NYC Overworld – a 1:1 free-roam Manhattan in the browser](https://nycoverworld.volkopat.me)** — 18 points · 7 comments · by volkopat2 · [discuss](https://news.ycombinator.com/item?id=51065080)
-6. **[Show HN: LabStock – a marketplace for used and surplus lab equipment](https://www.labstock.shop/)** — 8 points · 1 comments · by jaskirat16 · [discuss](https://news.ycombinator.com/item?id=51070096)
-7. **[Show HN: Lodge – Open-source alternative to Palantir Foundry](https://github.com/lodge-data/lodge)** — 7 points · 2 comments · by 047mark · [discuss](https://news.ycombinator.com/item?id=51061624)
-8. **[Show HN: Monitoring My Happiness](https://vanhunteradams.com/Math/Journal/Journal.html)** — 7 points · 1 comments · by vha3 · [discuss](https://news.ycombinator.com/item?id=51065996)
-9. **[Show HN: Hammer Time – De-stress by breaking glassware](https://muv.io/hammer)** — 6 points · 5 comments · by fivesigma · [discuss](https://news.ycombinator.com/item?id=51060530)
-10. **[Show HN: Hacker News with the missing slop button](https://sloppy.news)** — 6 points · 0 comments · by remywang · [discuss](https://news.ycombinator.com/item?id=51071355)
+1. **[Show HN: OpenSurgery – practice surgery in your browser](https://www.opensurgery.com)** — 19 points · 17 comments · by samaralihussain · [discuss](https://news.ycombinator.com/item?id=51072218)
+2. **[Show HN: Multiplayer ADE for Teams Alignment](https://chord.xerus.ai)** — 13 points · 3 comments · by raghav0610 · [discuss](https://news.ycombinator.com/item?id=51081274)
+3. **[Show HN: An open 3D model of London you can walk, drive and fly around](https://open-3d-london.maxharrison.me)** — 9 points · 0 comments · by maxharrison · [discuss](https://news.ycombinator.com/item?id=51073855)
+4. **[Show HN: Broland – Planetary simulation engine in the browser](https://github.com/adamveld12/broland)** — 7 points · 3 comments · by adamveld12 · [discuss](https://news.ycombinator.com/item?id=51081184)
+5. **[Show HN: IconModel – Programmable vector icons (11.5k concepts, 25 operators)](https://icon.cooking/demo)** — 6 points · 1 comments · by alxzw · [discuss](https://news.ycombinator.com/item?id=51073744)
+6. **[Show HN: FitCheck – estimate which local AI models your GPU can run](https://redlinecortex.itch.io/fitcheck)** — 6 points · 1 comments · by redlinecortex · [discuss](https://news.ycombinator.com/item?id=51073077)
+7. **[Show HN:Turn your Claude Code and Codex logs into a 3D planet, in the browser](https://onemilliontoken.com)** — 6 points · 0 comments · by apherio · [discuss](https://news.ycombinator.com/item?id=51077548)
+8. **[Show HN: A font that styles Markdown as you type](https://krzyzanowskim.com/notosans-markdown/)** — 6 points · 0 comments · by krzyzanowskim · [discuss](https://news.ycombinator.com/item?id=51077485)
+9. **[Show HN: A fun chess game I made for my kid](https://chess-in-the-park.crisp-rain-5916.chatgpt.site)** — 5 points · 3 comments · by coziestSoup · [discuss](https://news.ycombinator.com/item?id=51073713)
+10. **[Show HN: Hourglass – Step into 60 living historical eras](https://enterhourglass.com/)** — 5 points · 2 comments · by jfletcher64 · [discuss](https://news.ycombinator.com/item?id=51074360)
 <!-- digest:end -->
 
 > 规则：过去 24 小时内、达到分数门槛的 Show HN，按热度取 Top 10，不足则照实少列。
