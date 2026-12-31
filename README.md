@@ -9,18 +9,18 @@
 ## Today
 
 <!-- digest:start -->
-**2026-12-30**
+**2026-12-31**
 
-1. **[Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/)** — 227 points · 79 comments · by saretup · [discuss](https://news.ycombinator.com/item?id=51104266)
-2. **[Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM](https://john-leitch.github.io/win31.html)** — 182 points · 87 comments · by JohnLeitch · [discuss](https://news.ycombinator.com/item?id=51104864)
-3. **[Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX](https://github.com/colombo-77/trapman)** — 115 points · 18 comments · by champike · [discuss](https://news.ycombinator.com/item?id=51102137)
-4. **[Show HN: Running Qwen4-35B-A3B without quantization on a 4GB laptop GPU](https://github.com/AmaLS367/AmaFloat)** — 23 points · 11 comments · by Ama12 · [discuss](https://news.ycombinator.com/item?id=51102408)
-5. **[Show HN: Night Photography Planner](https://starposure.com/)** — 21 points · 3 comments · by brianhama · [discuss](https://news.ycombinator.com/item?id=51102057)
-6. **[Show HN: A word folding puzzle featuring a daily fox cartoon](https://foxmot.com/)** — 17 points · 5 comments · by pell · [discuss](https://news.ycombinator.com/item?id=51103957)
-7. **[Show HN: VG – A heterogeneous parallel language for CPUs and GPUs](https://github.com/Kaiyao-Ge/vg-api)** — 15 points · 0 comments · by virtualkyrie · [discuss](https://news.ycombinator.com/item?id=51113247)
-8. **[Show HN: CeDesk– MIT-licensed, self-hosted alternative to Freshdesk and Intercom](https://github.com/Cevanos/CeDesk)** — 13 points · 25 comments · by amoldwalunj · [discuss](https://news.ycombinator.com/item?id=51102981)
-9. **[Show HN: Live California utility outage scoreboard and 24h storm replay](https://utilityscoreboard.com/)** — 10 points · 3 comments · by IntToDouble · [discuss](https://news.ycombinator.com/item?id=51111203)
-10. **[Show HN: Proofsheet – open-source agentic video editing](https://proofsheet.cc/)** — 7 points · 0 comments · by qiqing · [discuss](https://news.ycombinator.com/item?id=51109091)
+1. **[Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale](https://strict.ai/blog/peer-to-peer-mac-screen-sharing)** — 63 points · 28 comments · by jjeremycai · [discuss](https://news.ycombinator.com/item?id=51122864)
+2. **[Show HN: Much Faster Rust Compiles](https://github.com/eisbaw/rustc-brr)** — 24 points · 13 comments · by eisbaw · [discuss](https://news.ycombinator.com/item?id=51121230)
+3. **[Show HN: Hack is now optimized for iPhone Duo, plus toggle to block AI posts](https://news.ycombinator.com/item?id=51121498)** — 18 points · 3 comments · by busymom0 · [discuss](https://news.ycombinator.com/item?id=51121498)
+4. **[Show HN: I indexed 200k UI components so Claude stops building its own](https://github.com/mishafyi/OpenDesign-MCP)** — 18 points · 2 comments · by mishazero · [discuss](https://news.ycombinator.com/item?id=51123786)
+5. **[Show HN: Agnet Native Software Factory](https://github.com/rpgeeganage/useless_os)** — 14 points · 0 comments · by poc-projects · [discuss](https://news.ycombinator.com/item?id=51123734)
+6. **[Show HN: A colorful QR-like code w/ 10x text capacity and high distortion resist](https://github.com/minimaxir/qoolr)** — 11 points · 5 comments · by minimaxir · [discuss](https://news.ycombinator.com/item?id=51126393)
+7. **[Show HN: 16MB speech recognition in web assembly](https://chuanqisun.github.io/warp-stt/)** — 10 points · 4 comments · by low_tech_punk · [discuss](https://news.ycombinator.com/item?id=51127639)
+8. **[Show HN: Software Factory as Agent via OS](https://news.ycombinator.com/item?id=51123482)** — 10 points · 0 comments · by marked-down · [discuss](https://news.ycombinator.com/item?id=51123482)
+9. **[Show HN: Git Orbit – Your GitHub activity as a pixel-art planet](https://mowhry.github.io/git-orbit/)** — 9 points · 6 comments · by jskb · [discuss](https://news.ycombinator.com/item?id=51120331)
+10. **[Show HN: Nodra](https://playnodra.com/)** — 7 points · 2 comments · by a2ra-ms · [discuss](https://news.ycombinator.com/item?id=51124471)
 <!-- digest:end -->
 
 > Rules: Show HN posts from the last 24 hours above a points threshold, Top 10 by score, fewer if fewer qualify.
