@@ -11,18 +11,18 @@
 ## 今日精选
 
 <!-- digest:start -->
-**2026-12-31**
+**2027-01-01**
 
-1. **[Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale](https://strict.ai/blog/peer-to-peer-mac-screen-sharing)** — 63 points · 28 comments · by jjeremycai · [discuss](https://news.ycombinator.com/item?id=51122864)
-2. **[Show HN: Much Faster Rust Compiles](https://github.com/eisbaw/rustc-brr)** — 24 points · 13 comments · by eisbaw · [discuss](https://news.ycombinator.com/item?id=51121230)
-3. **[Show HN: Hack is now optimized for iPhone Duo, plus toggle to block AI posts](https://news.ycombinator.com/item?id=51121498)** — 18 points · 3 comments · by busymom0 · [discuss](https://news.ycombinator.com/item?id=51121498)
-4. **[Show HN: I indexed 200k UI components so Claude stops building its own](https://github.com/mishafyi/OpenDesign-MCP)** — 18 points · 2 comments · by mishazero · [discuss](https://news.ycombinator.com/item?id=51123786)
-5. **[Show HN: Agnet Native Software Factory](https://github.com/rpgeeganage/useless_os)** — 14 points · 0 comments · by poc-projects · [discuss](https://news.ycombinator.com/item?id=51123734)
-6. **[Show HN: A colorful QR-like code w/ 10x text capacity and high distortion resist](https://github.com/minimaxir/qoolr)** — 11 points · 5 comments · by minimaxir · [discuss](https://news.ycombinator.com/item?id=51126393)
-7. **[Show HN: 16MB speech recognition in web assembly](https://chuanqisun.github.io/warp-stt/)** — 10 points · 4 comments · by low_tech_punk · [discuss](https://news.ycombinator.com/item?id=51127639)
-8. **[Show HN: Software Factory as Agent via OS](https://news.ycombinator.com/item?id=51123482)** — 10 points · 0 comments · by marked-down · [discuss](https://news.ycombinator.com/item?id=51123482)
-9. **[Show HN: Git Orbit – Your GitHub activity as a pixel-art planet](https://mowhry.github.io/git-orbit/)** — 9 points · 6 comments · by jskb · [discuss](https://news.ycombinator.com/item?id=51120331)
-10. **[Show HN: Nodra](https://playnodra.com/)** — 7 points · 2 comments · by a2ra-ms · [discuss](https://news.ycombinator.com/item?id=51124471)
+1. **[Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube](https://henrygetz.github.io/PhotoBomb3D/)** — 31 points · 1 comments · by photofold3d · [discuss](https://news.ycombinator.com/item?id=51143447)
+2. **[Show HN: Convert raster images to editable SVGs in the browser – VectorRabbit](https://off-by-some.github.io/VectorRabbit/)** — 15 points · 1 comments · by off-by-some · [discuss](https://news.ycombinator.com/item?id=51141609)
+3. **[Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated](https://www.adashape.com)** — 11 points · 3 comments · by fsloth · [discuss](https://news.ycombinator.com/item?id=51130642)
+4. **[Show HN: Voxel Viewer – Inspect 3D prints and sliced G-code as voxels in browser](https://stephenwil.github.io/voxel-viewer/?demo=gcode)** — 7 points · 1 comments · by stephenwil · [discuss](https://news.ycombinator.com/item?id=51141279)
+5. **[Show HN: A ~1400 ELO chess engine in pure CSS. No JavaScript/WASM](https://github.com/mitchazj/pure-css-chess)** — 5 points · 5 comments · by mitchellazj · [discuss](https://news.ycombinator.com/item?id=51143334)
+6. **[Show HN: Opus 5.6 My GitHub page is now an open-world game](https://news.ycombinator.com/item?id=51139658)** — 5 points · 5 comments · by k3ntaki · [discuss](https://news.ycombinator.com/item?id=51139658)
+7. **[Show HN: Science Signals – AI finds the 5 most important science papers daily](https://sciencesignals.com/)** — 5 points · 5 comments · by MWB73 · [discuss](https://news.ycombinator.com/item?id=51135653)
+8. **[Show HN: Have fun, cause trouble, be a duck](https://richardberwick.com/fun/)** — 5 points · 1 comments · by ricberw · [discuss](https://news.ycombinator.com/item?id=51139044)
+9. **[Show HN: Creating lean proofs for more minor theories with public agents](https://github.com/rubberduckmaths/octonary-cubic)** — 5 points · 0 comments · by AnotherGoodName · [discuss](https://news.ycombinator.com/item?id=51141439)
+10. **[Show HN: Pixelbear – mini apps on a Divoom MiniToo](https://pixelbear-97350c.pages.nakarmamana.ch/)** — 5 points · 0 comments · by alfanick · [discuss](https://news.ycombinator.com/item?id=51137708)
 <!-- digest:end -->
 
 > 规则：过去 24 小时内、达到分数门槛的 Show HN，按热度取 Top 10，不足则照实少列。
