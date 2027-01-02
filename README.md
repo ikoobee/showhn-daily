@@ -9,18 +9,18 @@
 ## Today
 
 <!-- digest:start -->
-**2027-01-01**
+**2027-01-02**
 
-1. **[Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube](https://henrygetz.github.io/PhotoBomb3D/)** — 31 points · 1 comments · by photofold3d · [discuss](https://news.ycombinator.com/item?id=51143447)
-2. **[Show HN: Convert raster images to editable SVGs in the browser – VectorRabbit](https://off-by-some.github.io/VectorRabbit/)** — 15 points · 1 comments · by off-by-some · [discuss](https://news.ycombinator.com/item?id=51141609)
-3. **[Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated](https://www.adashape.com)** — 11 points · 3 comments · by fsloth · [discuss](https://news.ycombinator.com/item?id=51130642)
-4. **[Show HN: Voxel Viewer – Inspect 3D prints and sliced G-code as voxels in browser](https://stephenwil.github.io/voxel-viewer/?demo=gcode)** — 7 points · 1 comments · by stephenwil · [discuss](https://news.ycombinator.com/item?id=51141279)
-5. **[Show HN: A ~1400 ELO chess engine in pure CSS. No JavaScript/WASM](https://github.com/mitchazj/pure-css-chess)** — 5 points · 5 comments · by mitchellazj · [discuss](https://news.ycombinator.com/item?id=51143334)
-6. **[Show HN: Opus 5.6 My GitHub page is now an open-world game](https://news.ycombinator.com/item?id=51139658)** — 5 points · 5 comments · by k3ntaki · [discuss](https://news.ycombinator.com/item?id=51139658)
-7. **[Show HN: Science Signals – AI finds the 5 most important science papers daily](https://sciencesignals.com/)** — 5 points · 5 comments · by MWB73 · [discuss](https://news.ycombinator.com/item?id=51135653)
-8. **[Show HN: Have fun, cause trouble, be a duck](https://richardberwick.com/fun/)** — 5 points · 1 comments · by ricberw · [discuss](https://news.ycombinator.com/item?id=51139044)
-9. **[Show HN: Creating lean proofs for more minor theories with public agents](https://github.com/rubberduckmaths/octonary-cubic)** — 5 points · 0 comments · by AnotherGoodName · [discuss](https://news.ycombinator.com/item?id=51141439)
-10. **[Show HN: Pixelbear – mini apps on a Divoom MiniToo](https://pixelbear-97350c.pages.nakarmamana.ch/)** — 5 points · 0 comments · by alfanick · [discuss](https://news.ycombinator.com/item?id=51137708)
+1. **[Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer](https://ooopsie.dev/)** — 235 points · 103 comments · by mattgodbolt · [discuss](https://news.ycombinator.com/item?id=51146566)
+2. **[Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling](https://github.com/ianchitdas/Cadence)** — 114 points · 34 comments · by anchit555 · [discuss](https://news.ycombinator.com/item?id=51145206)
+3. **[Show HN: Big Dill – Pickleball in the browser](https://playbigdill.com/)** — 50 points · 18 comments · by zhengmingw · [discuss](https://news.ycombinator.com/item?id=51148106)
+4. **[Show HN: Math Skill Trees](https://mathy.game/skill-trees)** — 38 points · 5 comments · by gmays · [discuss](https://news.ycombinator.com/item?id=51152027)
+5. **[Show HN: I built a local-first typesetting studio, Manicule](https://vnymay.github.io/Manicule/)** — 33 points · 15 comments · by VNyMay · [discuss](https://news.ycombinator.com/item?id=51145721)
+6. **[Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes](https://github.com/calebj0seph/yonder)** — 28 points · 3 comments · by calebj0seph · [discuss](https://news.ycombinator.com/item?id=51148930)
+7. **[Show HN: mi1gba – Run Monkey Island 1 on a GBA](https://github.com/iamjackg/mi1gba)** — 27 points · 2 comments · by iamjackg · [discuss](https://news.ycombinator.com/item?id=51148773)
+8. **[Show HN: I typeset 27,000 books to make a new literature archive](https://whimsy.fm/archive)** — 21 points · 20 comments · by michaelbenko · [discuss](https://news.ycombinator.com/item?id=51147606)
+9. **[Show HN: Explore New York City in Lego](https://brandonbarker.me/brick-nyc/)** — 9 points · 10 comments · by ProjectBarks · [discuss](https://news.ycombinator.com/item?id=51151198)
+10. **[Show HN: Porthog – See what's running on your localhost ports](https://github.com/sutharjay1/porthog)** — 9 points · 5 comments · by sutharjay1 · [discuss](https://news.ycombinator.com/item?id=51145950)
 <!-- digest:end -->
 
 > Rules: Show HN posts from the last 24 hours above a points threshold, Top 10 by score, fewer if fewer qualify.
